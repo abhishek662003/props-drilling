@@ -1,7 +1,10 @@
 const UserCard = (props) => {
   return (
     <div>
-  {props.user}
+        <p>{props.user.name}</p>
+        <p>{props.user.age}</p>
+        <p>{props.user.role}</p>
+  
 </div>
   )
 }
