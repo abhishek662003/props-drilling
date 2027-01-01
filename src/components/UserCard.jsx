@@ -1,11 +1,12 @@
+import UserDetails  from "./UserDetails"
 const UserCard = (props) => {
   return (
-    <div>
-        <p>{props.user.name}</p>
-        <p>{props.user.age}</p>
-        <p>{props.user.role}</p>
-  
-</div>
+    <UserDetails>
+        <p>Name: {props.user.name}</p>
+        <p>Age: {props.user.age}</p>
+        <p>Role: {props.user.role}</p>
+        
+</UserDetails>
   )
 }
 
