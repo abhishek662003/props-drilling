@@ -1,8 +1,8 @@
 import UserCard from "./UserCard"
 
-const Profile = () => {
+const Profile = (props) => {
   return (
-    <UserCard/>
+    <UserCard user = {props.user}/>
   )
 }
 

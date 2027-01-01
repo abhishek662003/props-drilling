@@ -1,7 +1,7 @@
-const UserCard = () => {
+const UserCard = (props) => {
   return (
     <div>
-  
+  {props.user}
 </div>
   )
 }
