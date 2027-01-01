@@ -1,8 +1,12 @@
 import UserActions from './UserActions.jsx'
 
-const UserDetails = () => {
+const UserDetails = (props) => {
   return (
-    <UserActions/>
+    <div>
+      <p>Name: {props.user.name}</p>
+      <p>Age: {props.user.age}</p>
+      <p>Role: {props.user.role}</p>
+    </div>
   )
 }
 
