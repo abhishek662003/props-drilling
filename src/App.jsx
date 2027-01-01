@@ -2,7 +2,7 @@ import Dashboard from "./components/Dashboard"
 
 const App = () => {
   return (
-   <Dashboard></Dashboard>
+   <Dashboard user="Manaswi"></Dashboard>
   )
 }
 

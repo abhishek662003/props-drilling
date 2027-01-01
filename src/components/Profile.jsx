@@ -2,7 +2,7 @@ import UserCard from "./UserCard"
 
 const Profile = () => {
   return (
-<UserCard> </UserCard>
+    <UserCard/>
   )
 }
 

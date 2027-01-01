@@ -1,8 +1,8 @@
 import Profile from './Profile.jsx'
 
-const Dashboard = () => {
+const Dashboard = (props) => {
   return (
-    <Profile></Profile>
+    <Profile>{user.props}</Profile>
   )
 }
 
