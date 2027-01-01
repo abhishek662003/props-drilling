@@ -6,6 +6,8 @@ const UserDetails = (props) => {
       <p>Name: {props.user.name}</p>
       <p>Age: {props.user.age}</p>
       <p>Role: {props.user.role}</p>
+
+      <UserActions user={props.user} />
     </div>
   )
 }

@@ -1,6 +1,8 @@
-const UserActions = () => {
+const UserActions = (props) => {
   return (
-    <>first</>
+    <div>
+        <p>Welcome ,{props.user.name} </p>
+    </div>
   )
 }
 
