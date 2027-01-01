@@ -1,7 +1,10 @@
 import UserDetails  from "./UserDetails"
 const UserCard = (props) => {
   return (
-    <UserDetails user= {props.user} />
+    <div className="w-[350px] bg-amber-100 rounded-3xl shadow-2xl p-4">
+        <UserDetails user= {props.user} />
+    </div>
+    
 
 
   )
