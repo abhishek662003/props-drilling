@@ -1,6 +1,8 @@
+import Dashboard from "./components/Dashboard"
+
 const App = () => {
   return (
-    <h1 className="text-2xl">first prop-drilling</h1>
+   <Dashboard></Dashboard>
   )
 }
 
